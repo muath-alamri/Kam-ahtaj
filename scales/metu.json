@@ -1,0 +1,34 @@
+{
+  "id": "metu",
+  "name": {
+    "en": "Middle East Technical University",
+    "tr": "Orta Doğu Teknik Üniversitesi",
+    "ar": "جامعة الشرق الأوسط التقنية"
+  },
+  "country": "TR",
+  "max": 4,
+  "fixed": true,
+  "pass": "DD",
+  "grades": [
+    {"g": "AA", "min": 90, "points": 4},
+    {"g": "BA", "min": 85, "points": 3.5},
+    {"g": "BB", "min": 80, "points": 3},
+    {"g": "CB", "min": 75, "points": 2.5},
+    {"g": "CC", "min": 70, "points": 2},
+    {"g": "DC", "min": 65, "points": 1.5},
+    {"g": "DD", "min": 60, "points": 1},
+    {"g": "FD", "min": 50, "points": 0.5},
+    {"g": "FF", "min": 0, "points": 0}
+  ],
+  "sources": [
+    {
+      "name": {
+        "en": "METU Registrar",
+        "tr": "ODTÜ Öğrenci İşleri"
+      },
+      "url": "https://oidb.metu.edu.tr/en/node/32",
+      "checked": "2026-12-23"
+    }
+  ],
+  "note": "FD earns points but is a failing grade, so DD is the lowest pass."
+}

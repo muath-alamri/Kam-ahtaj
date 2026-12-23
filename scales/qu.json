@@ -1,0 +1,31 @@
+{
+  "id": "qu",
+  "name": {
+    "en": "Qatar University",
+    "ar": "جامعة قطر"
+  },
+  "country": "QA",
+  "max": 4,
+  "fixed": true,
+  "grades": [
+    {"g": "A", "min": 90, "points": 4},
+    {"g": "B+", "min": 85, "points": 3.5},
+    {"g": "B", "min": 80, "points": 3},
+    {"g": "C+", "min": 75, "points": 2.5},
+    {"g": "C", "min": 70, "points": 2},
+    {"g": "D+", "min": 65, "points": 1.5},
+    {"g": "D", "min": 60, "points": 1},
+    {"g": "F", "min": 0, "points": 0}
+  ],
+  "sources": [
+    {
+      "name": {
+        "en": "Qatar University",
+        "ar": "جامعة قطر"
+      },
+      "url": "https://www.qu.edu.qa/en-us/students/registration/student-records/grade-symbols",
+      "checked": "2026-12-23"
+    }
+  ],
+  "note": "Undergraduate table. The graduate table fails below 70."
+}

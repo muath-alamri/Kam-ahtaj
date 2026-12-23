@@ -1,0 +1,54 @@
+{
+  "name": "kam-ahtaj",
+  "version": "1.0.0",
+  "description": "Plan a semester: what each course still needs, the easiest way to a GPA goal, and official grading scales as data",
+  "keywords": [
+    "gpa",
+    "gpa-calculator",
+    "grade-calculator",
+    "grading-scale",
+    "final-exam",
+    "study-planner",
+    "university",
+    "students",
+    "education",
+    "arabic",
+    "saudi-arabia",
+    "i18n",
+    "rtl"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./scales.json": "./scales.json"
+  },
+  "bin": {
+    "kam-ahtaj": "bin/kam-ahtaj.mjs"
+  },
+  "files": [
+    "src/core.js",
+    "src/scales.js",
+    "src/index.js",
+    "src/index.d.ts",
+    "scales.json",
+    "bin"
+  ],
+  "scripts": {
+    "build": "node scripts/build-scales.mjs",
+    "test": "node --test test/*.test.js",
+    "start": "node scripts/serve.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "homepage": "https://muath-alamri.github.io/Kam-ahtaj/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/muath-alamri/Kam-ahtaj.git"
+  },
+  "bugs": "https://github.com/muath-alamri/Kam-ahtaj/issues"
+}

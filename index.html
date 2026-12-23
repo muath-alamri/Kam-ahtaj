@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>What do I need?</title>
+<meta name="description" content="Plan your semester. Every course is a mountain: drag its flag to the grade you want and watch your GPA rise like the sun. In seven languages. خطط ترمك ولقَ أسهل طريق لمعدلك.">
+<meta property="og:title" content="What do I need? كم أحتاج؟">
+<meta property="og:description" content="Plan your semester and find the easiest way to your GPA goal. خطط ترمك ولقَ أسهل طريق لمعدلك.">
+<meta property="og:type" content="website">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#122f5e">
+<link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Changa:wght@700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="sky" id="sky">
+  <svg class="stars" id="stars" aria-hidden="true"></svg>
+  <div class="top"><span class="brand" data-t="brand">Kam Ahtaj</span><label class="lang"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 100 18 9 9 0 000-18zM3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><select id="lang" data-l="language" aria-label="Language"></select></label></div>
+  <div class="head">
+    <h1 id="hero">I’ve finished <input id="ph" inputmode="decimal" autocomplete="off" data-l="fHours" aria-label="Credit hours finished"> hours with a <input id="pg" inputmode="decimal" autocomplete="off" data-l="fGpa" aria-label="Current GPA"> GPA. What do I need this semester to reach <input id="goal" inputmode="decimal" autocomplete="off" data-l="fGoal" aria-label="GPA you want">?</h1>
+    <div class="say" aria-live="polite"><p id="gap"></p><p id="req"></p></div>
+    <div class="sunbox"><svg class="birds" viewBox="0 0 120 60" aria-hidden="true"><path d="M8 30q9-12 17 0q9-12 17 0M50 14q7-9 13 0q7-9 13 0M72 44q6-8 11 0q6-8 11 0"/></svg><div class="ring" id="ring"><b id="goalTag" dir="ltr"></b></div><div class="sun" id="sun"><strong id="gpa" dir="ltr"></strong></div></div>
+  </div>
+  <div class="ridge" id="ridge">
+    <svg class="far" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true"><path d="M0 300V176L70 128L140 170L235 84L330 158L430 66L545 150L640 98L735 168L850 74L955 156L1060 104L1200 180V300Z"/><path d="M0 300V232L110 176L190 224L300 150L420 232L520 170L610 226L720 158L830 230L940 172L1050 236L1130 190L1200 222V300Z"/></svg>
+    <div class="range" id="range"><div class="inner" id="inner">
+      <div class="zone" id="zone"><svg class="art" id="art" aria-hidden="true"></svg><div class="flags" id="flags"></div></div>
+      <ol class="feet" id="feet"></ol>
+    </div></div>
+    <div class="cliff" id="cliff" aria-hidden="true"></div>
+  </div>
+</header>
+
+<main>
+<section class="plan"><div class="in">
+  <div class="key"><p data-t="hint">Drag a flag up or down.</p><ul><li class="k1" data-t="earned">Earned</li><li class="k2" data-t="needed">Needed</li><li class="k3" data-t="open">Still possible</li></ul></div>
+  <div class="go">
+    <button class="find" id="find" type="button"></button>
+    <label class="fl"><span data-t="floor">Lowest grade I’d accept</span><select id="floor" dir="ltr"></select></label>
+    <p id="note" role="status"></p>
+    <button class="btn o" id="undo" type="button" data-t="undo" hidden>Restore my targets</button>
+    <div class="tip" id="tip"><p id="tipT"></p><button class="btn" id="take" type="button" data-t="apply">Do it</button></div>
+    <p class="eg" id="eg"><span data-t="sample">These numbers are an example.</span> <button id="wipe" type="button" data-t="wipe">Start with my courses</button></p>
+    <div class="row"><button class="btn o" id="add" type="button" data-t="add">Add a course</button><button class="btn o" id="copy" type="button" data-t="copy">Copy the plan</button><button class="btn o" id="pic" type="button" data-t="picture">Make a picture</button></div>
+  </div>
+  <div class="card" id="card"></div>
+</div></section>
+
+<section class="long"><svg class="edge" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1200V22C1040 62 900 8 720 30C520 56 420 10 260 28C140 42 60 60 0 34Z"/></svg><div class="in">
+  <h2 id="far">If I take <input id="load" inputmode="decimal" autocomplete="off" data-l="fLoad" aria-label="Hours each semester"> hours a semester and average <input id="avg" inputmode="decimal" autocomplete="off" data-l="fAvg" aria-label="GPA each semester">, when do I reach <input id="fgoal" inputmode="decimal" autocomplete="off" data-l="fFar" aria-label="Long-term GPA goal">?</h2>
+  <p class="ans" id="farOut" aria-live="polite"></p>
+  <div class="climb" id="climb"></div>
+  <div class="what" id="what"><h3 data-t="farT">What if I average…</h3><ul id="rates"></ul></div>
+</div></section>
+
+<section class="set"><div class="in">
+  <div><h2 data-t="scale">Grading scale</h2><label><span data-t="pick">Your university</span><select id="scale"></select></label><p class="sm" id="src"></p><p class="warn" id="examples" data-t="examples" hidden></p>
+    <h3 data-t="mins">Lowest mark for each grade</h3><div id="mins"></div><p class="err" id="merr" role="alert"></p><button class="btn o" id="reset" type="button" data-t="reset">Restore original values</button></div>
+  <div><h2 data-t="backup">Backup</h2><p data-t="backupT">Your data lives in this browser only.</p><textarea id="paste" data-l="paste" aria-label="Paste your backup here" dir="ltr"></textarea><p class="err" id="lerr" role="alert"></p><div class="row"><button class="btn" id="save" type="button" data-t="copyData">Copy my data</button><button class="btn o" id="restore" type="button" data-t="restore">Restore</button></div></div>
+</div></section>
+</main>
+
+<footer class="foot"><svg class="edge" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1200V30C1080 6 960 58 780 36C600 14 480 60 300 40C180 26 80 8 0 26Z"/></svg><div class="in">
+  <div><h2 data-t="openSource">Open source</h2><p data-t="openT">The maths is a standalone library with no dependencies.</p><a class="btn" id="repo" target="_blank" rel="noopener" data-t="repo" hidden>View on GitHub</a></div>
+  <pre dir="ltr"><code>import { need, plan } from 'kam-ahtaj';
+
+need(58, 60, 90);
+<b>// { status: 'need', marks: 32, rest: 40, share: 0.8 }</b>
+
+plan(scale, courses, { prevHours: 62,
+  prevGpa: 3.21, goal: 3.25 });
+<b>// the easiest target for every course</b></code></pre>
+  <p class="pv" data-t="privacy">Your marks stay in your browser and are never sent anywhere.</p>
+</div></footer>
+
+<dialog id="box" aria-labelledby="boxT"><h2 id="boxT" data-t="pictureT">Your plan as a picture</h2><img id="shot" alt=""><p data-t="hold">On a phone, press and hold the picture to save it.</p><div class="row"><button class="btn" id="share" type="button" data-t="share">Share</button><button class="btn" id="keep" type="button" data-t="save">Save</button><button class="btn o" id="shut" type="button" data-t="close">Close</button></div></dialog>
+<div class="toast" id="toast" role="status" hidden></div>
+<script type="module">
+import { start } from './src/app.js';
+start();
+try { navigator.serviceWorker?.register('sw.js').catch(() => {}); } catch { /* not allowed here */ }
+</script>
+</body>
+</html>

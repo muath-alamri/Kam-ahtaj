@@ -1,0 +1,68 @@
+{
+  "id": "sa-4",
+  "name": {
+    "en": "Common scale, out of 4",
+    "ar": "السلم المنتشر، من 4",
+    "es": "Escala común, sobre 4",
+    "fr": "Barème courant, sur 4",
+    "tr": "Yaygın sistem, 4 üzerinden",
+    "ur": "عام اسکیل، 4 میں سے",
+    "zh": "通用标准（4 分制）"
+  },
+  "country": "SA",
+  "max": 4,
+  "fixed": true,
+  "grades": [
+    {"g": "A+", "min": 95, "points": 4},
+    {"g": "A", "min": 90, "points": 3.75},
+    {"g": "B+", "min": 85, "points": 3.5},
+    {"g": "B", "min": 80, "points": 3},
+    {"g": "C+", "min": 75, "points": 2.5},
+    {"g": "C", "min": 70, "points": 2},
+    {"g": "D+", "min": 65, "points": 1.5},
+    {"g": "D", "min": 60, "points": 1},
+    {"g": "F", "min": 0, "points": 0}
+  ],
+  "sources": [
+    {
+      "name": {
+        "en": "Umm Al-Qura University",
+        "ar": "جامعة أم القرى"
+      },
+      "url": "https://uqu.edu.sa/en/english/83981",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": {
+        "en": "Prince Sultan University",
+        "ar": "جامعة الأمير سلطان"
+      },
+      "url": "https://info.psu.edu.sa/RSEUL_Eng/files/basic-html/page74.html",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": {
+        "en": "Najran University",
+        "ar": "جامعة نجران"
+      },
+      "url": "https://dadr.nu.edu.sa/en/54",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": {
+        "en": "Majmaah University",
+        "ar": "جامعة المجمعة"
+      },
+      "url": "https://www.mu.edu.sa/en/deanships/deanship-of-admission-and-registration/1723",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": {
+        "en": "Princess Nourah University",
+        "ar": "جامعة الأميرة نورة"
+      },
+      "url": "https://pnu.edu.sa/en/Deanship/Registration/Pages/FinalTests.aspx",
+      "checked": "2026-12-23"
+    }
+  ]
+}

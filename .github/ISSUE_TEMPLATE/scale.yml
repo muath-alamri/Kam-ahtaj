@@ -1,0 +1,46 @@
+name: Add or correct a grading scale
+description: Your university is missing, or its numbers are wrong
+title: "Scale: "
+labels: [scale]
+body:
+  - type: input
+    id: university
+    attributes:
+      label: University
+      description: In Arabic and English if you can.
+    validations:
+      required: true
+  - type: input
+    id: country
+    attributes:
+      label: Country
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source
+      description: A link to the regulation, catalogue or registrar page that shows the table.
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: table
+    attributes:
+      label: Grades
+      description: One per line - letter, lowest mark, points.
+      placeholder: |
+        A+  95  4.00
+        A   90  3.75
+    validations:
+      required: true
+  - type: dropdown
+    id: fixed
+    attributes:
+      label: Are the lowest marks set by the university?
+      options:
+        - Yes, they are in the official table
+        - No, each instructor sets them
+        - I don't know
+    validations:
+      required: true

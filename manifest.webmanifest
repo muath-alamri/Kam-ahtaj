@@ -1,0 +1,13 @@
+{
+  "name": "Kam Ahtaj · كم أحتاج",
+  "short_name": "Kam Ahtaj",
+  "description": "Plan a semester and find the easiest way to a GPA goal",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#122f5e",
+  "theme_color": "#122f5e",
+  "icons": [
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

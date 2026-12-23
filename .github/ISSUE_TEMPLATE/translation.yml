@@ -1,0 +1,27 @@
+name: Fix or add a translation
+description: Something reads oddly in your language, or your language is missing
+title: "Translation: "
+labels: [translation]
+body:
+  - type: input
+    id: language
+    attributes:
+      label: Language
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: What reads wrong, and what should it say?
+      description: Copy the text from the page. A screenshot helps too. For a new language, say so here and see docs/add-a-language.md.
+    validations:
+      required: true
+  - type: dropdown
+    id: native
+    attributes:
+      label: Is it your first language?
+      options:
+        - "Yes"
+        - "No"
+    validations:
+      required: true

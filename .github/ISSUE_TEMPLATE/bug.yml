@@ -1,0 +1,23 @@
+name: Wrong result or broken page
+description: A number looks wrong, or something doesn't work
+title: "Bug: "
+labels: [bug]
+body:
+  - type: textarea
+    id: input
+    attributes:
+      label: What did you enter?
+      description: Scale, hours, marks and goal. "Copy my data" at the bottom of the page gives all of it; remove anything private first.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect, and what did you get?
+      description: For a wrong number, show how you worked it out.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Browser and device

@@ -1,0 +1,29 @@
+{
+  "id": "inter",
+  "name": {
+    "en": "Inter American University of Puerto Rico",
+    "es": "Universidad Interamericana de Puerto Rico",
+    "ar": "جامعة الأمريكتين في بورتوريكو"
+  },
+  "country": "PR",
+  "max": 4,
+  "fixed": true,
+  "grades": [
+    {"g": "A", "min": 90, "points": 4},
+    {"g": "B", "min": 80, "points": 3},
+    {"g": "C", "min": 70, "points": 2},
+    {"g": "D", "min": 60, "points": 1},
+    {"g": "F", "min": 0, "points": 0}
+  ],
+  "sources": [
+    {
+      "name": {
+        "en": "General catalog",
+        "es": "Catálogo general"
+      },
+      "url": "https://inter.smartcatalogiq.com/2022-2023/general-catalog-2022-2023/norms-and-services-related-to-the-office-of-the-registrar/grading-system",
+      "checked": "2026-12-23"
+    }
+  ],
+  "note": "The default scale. The catalog says that some programs and courses use others."
+}

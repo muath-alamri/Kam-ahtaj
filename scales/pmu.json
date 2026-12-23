@@ -1,0 +1,32 @@
+{
+  "id": "pmu",
+  "name": {
+    "en": "Prince Mohammad Bin Fahd University",
+    "ar": "جامعة الأمير محمد بن فهد"
+  },
+  "country": "SA",
+  "max": 4,
+  "fixed": false,
+  "grades": [
+    {"g": "A+", "min": 95, "points": 4},
+    {"g": "A", "min": 90, "points": 3.75},
+    {"g": "B+", "min": 85, "points": 3.5},
+    {"g": "B", "min": 80, "points": 3},
+    {"g": "C+", "min": 75, "points": 2.5},
+    {"g": "C", "min": 70, "points": 2},
+    {"g": "D+", "min": 65, "points": 1.5},
+    {"g": "D", "min": 60, "points": 1},
+    {"g": "F", "min": 0, "points": 0}
+  ],
+  "sources": [
+    {
+      "name": {
+        "en": "PMU advising handbook",
+        "ar": "دليل الإرشاد الأكاديمي"
+      },
+      "url": "https://www.pmu.edu.sa/pdf-html/advising-handbook-updated/advising_handbook_updated-40.html",
+      "checked": "2026-12-23"
+    }
+  ],
+  "note": "The handbook gives points per grade and no percentages. The min values are examples taken from sa-4."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ccny",
+  "name": {
+    "en": "City College of New York",
+    "ar": "كلية مدينة نيويورك"
+  },
+  "country": "US",
+  "max": 4,
+  "fixed": false,
+  "grades": [
+    {"g": "A+", "min": 97, "points": 4},
+    {"g": "A", "min": 93, "points": 4},
+    {"g": "A-", "min": 90, "points": 3.7},
+    {"g": "B+", "min": 87, "points": 3.3},
+    {"g": "B", "min": 83, "points": 3},
+    {"g": "B-", "min": 80, "points": 2.7},
+    {"g": "C+", "min": 77, "points": 2.3},
+    {"g": "C", "min": 73, "points": 2},
+    {"g": "C-", "min": 70, "points": 1.7},
+    {"g": "D+", "min": 67, "points": 1.3},
+    {"g": "D", "min": 63, "points": 1},
+    {"g": "D-", "min": 60, "points": 0.7},
+    {"g": "F", "min": 0, "points": 0}
+  ],
+  "sources": [
+    {
+      "name": {
+        "en": "CCNY Registrar"
+      },
+      "url": "https://www.ccny.cuny.edu/registrar/calculate-your-gpa",
+      "checked": "2026-12-23"
+    }
+  ],
+  "note": "The registrar's page gives points per grade and no percentages. The min values are common examples."
+}

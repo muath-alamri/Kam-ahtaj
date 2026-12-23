@@ -1,0 +1,31 @@
+# Once a month, checks that every official source is still online.
+# If any are gone it opens an issue, or adds to the one that is already open.
+name: sources
+on:
+  schedule:
+    - cron: '17 5 3 * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  sources:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - id: check
+        run: node scripts/check-sources.mjs
+      - if: steps.check.outputs.gone != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          GONE: ${{ steps.check.outputs.gone }}
+        run: |
+          gh label create sources --description "An official page has moved or gone" --color 7a1f10 --force
+          printf 'These official pages did not open in the monthly check:\n\n%s\n\nFind where each page went, compare the table with the scale, then update `url` and `checked`.\n' "$GONE" > body.md
+          open=$(gh issue list --label sources --state open --limit 1 --json number --jq '.[0].number // empty')
+          if [ -n "$open" ]; then gh issue comment "$open" --body-file body.md
+          else gh issue create --title "Official sources that have moved" --label sources --body-file body.md; fi

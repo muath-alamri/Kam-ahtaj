@@ -1,0 +1,61 @@
+{
+  "id": "sa-5",
+  "name": {
+    "en": "Common scale, out of 5",
+    "ar": "السلم المنتشر، من 5",
+    "es": "Escala común, sobre 5",
+    "fr": "Barème courant, sur 5",
+    "tr": "Yaygın sistem, 5 üzerinden",
+    "ur": "عام اسکیل، 5 میں سے",
+    "zh": "通用标准（5 分制）"
+  },
+  "country": "SA",
+  "max": 5,
+  "fixed": true,
+  "grades": [
+    {"g": "A+", "min": 95, "points": 5},
+    {"g": "A", "min": 90, "points": 4.75},
+    {"g": "B+", "min": 85, "points": 4.5},
+    {"g": "B", "min": 80, "points": 4},
+    {"g": "C+", "min": 75, "points": 3.5},
+    {"g": "C", "min": 70, "points": 3},
+    {"g": "D+", "min": 65, "points": 2.5},
+    {"g": "D", "min": 60, "points": 2},
+    {"g": "F", "min": 0, "points": 1}
+  ],
+  "sources": [
+    {
+      "name": {
+        "en": "King Saud University, College of Science",
+        "ar": "جامعة الملك سعود، كلية العلوم"
+      },
+      "url": "https://sciences.ksu.edu.sa/sites/sciences.ksu.edu.sa/files/attach/student_guid.pdf",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": {
+        "en": "Prince Sultan University",
+        "ar": "جامعة الأمير سلطان"
+      },
+      "url": "https://info.psu.edu.sa/RSEUL_Eng/files/basic-html/page74.html",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": {
+        "en": "Najran University",
+        "ar": "جامعة نجران"
+      },
+      "url": "https://dadr.nu.edu.sa/en/54",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": {
+        "en": "Princess Nourah University",
+        "ar": "جامعة الأميرة نورة"
+      },
+      "url": "https://pnu.edu.sa/en/Deanship/Registration/Pages/FinalTests.aspx",
+      "checked": "2026-12-23"
+    }
+  ],
+  "note": "A failing grade counts as 1.00 on this scale. King Saud University writes it as E."
+}

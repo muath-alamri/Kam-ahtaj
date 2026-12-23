@@ -1,0 +1,13 @@
+{
+  "scale": "sa-4",
+  "prevHours": 62,
+  "prevGpa": 3.21,
+  "goal": 3.25,
+  "courses": [
+    { "name": "Calculus 3", "h": 3, "got": 54, "of": 60 },
+    { "name": "Physics 2", "h": 4, "got": 49, "of": 60 },
+    { "name": "Dynamics", "h": 3, "got": 56, "of": 60 },
+    { "name": "Programming", "h": 3, "got": 58, "of": 60, "target": "A", "lock": true },
+    { "name": "Technical English", "h": 3, "got": 44, "of": 50 }
+  ]
+}

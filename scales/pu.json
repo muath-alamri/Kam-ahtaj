@@ -1,0 +1,33 @@
+{
+  "id": "pu",
+  "name": {
+    "en": "University of the Punjab",
+    "ur": "پنجاب یونیورسٹی، لاہور",
+    "ar": "جامعة البنجاب"
+  },
+  "country": "PK",
+  "max": 4,
+  "fixed": true,
+  "grades": [
+    {"g": "A", "min": 85, "points": 4},
+    {"g": "A-", "min": 80, "points": 3.7},
+    {"g": "B+", "min": 75, "points": 3.3},
+    {"g": "B", "min": 70, "points": 3},
+    {"g": "B-", "min": 65, "points": 2.7},
+    {"g": "C+", "min": 61, "points": 2.3},
+    {"g": "C", "min": 58, "points": 2},
+    {"g": "C-", "min": 55, "points": 1.7},
+    {"g": "D", "min": 50, "points": 1},
+    {"g": "F", "min": 0, "points": 0}
+  ],
+  "sources": [
+    {
+      "name": {
+        "en": "University of the Punjab",
+        "ur": "پنجاب یونیورسٹی"
+      },
+      "url": "https://www.pu.edu.pk/dpcc/rule_grading.htm",
+      "checked": "2026-12-23"
+    }
+  ]
+}
